@@ -59,4 +59,10 @@ app.Run();
 // by doing dotnet run , but with the dotnet watch we write the command once and when we complete it
 // then after saving the file the project will restart and will run on its own
 
-// dotnet new gitignore create the gitignore fileS
+// dotnet new gitignore create the gitignore file
+//git remote add origin https://github.com/Nandiniar/dating-app.git this command means ke mere local project ko
+// github ke iss repository se connect kar do
+
+// git remote means bhar wala repo jo github pe hai
+// add means naya connection add karo
+// publish branch pe click karne se humara remote setup and push dono hota hai
